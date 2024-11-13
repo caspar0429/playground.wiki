@@ -1,1 +1,1 @@
-Use Netflix on PS5 via PC local proxy.
+Access Netflix on PS5 via PC local proxy.
