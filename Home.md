@@ -9,6 +9,8 @@ Access Netflix on PS5 via PC local proxy.
 ![image](https://github.com/user-attachments/assets/b09c9142-5619-4bac-8b79-dfc6e0a65dda)
 ![image](https://github.com/user-attachments/assets/fa7b8e92-eb39-4b47-9c27-24bf15026c7b)
 ![image](https://github.com/user-attachments/assets/69365317-fc59-40ed-bf63-3c6952e23ece)
+![image](https://github.com/user-attachments/assets/349c1aad-8830-41a6-a3f5-a6c318bc1a5a)
+
 
 
 
